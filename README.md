@@ -2,6 +2,8 @@
 
 I build web apps with React, Next.js, TypeScript and Node.js, and add generative AI to them with AWS Bedrock and RAG (AI answers based on your own documents).
 
+I'm also building **ARQIVANTA**, a creative technology studio for 3D, architecture and digital experiences. Follow it on [Instagram](https://www.instagram.com/arqivanta/).
+
 [Email](mailto:chaithanyareddy786@gmail.com)
 
 ## What I do
