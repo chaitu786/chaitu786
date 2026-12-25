@@ -2,7 +2,7 @@
 
 I build web apps with React, Next.js, TypeScript and Node.js, and add generative AI to them with AWS Bedrock and RAG (AI answers based on your own documents).
 
-[Portfolio](https://chaitu.info) · [LinkedIn](https://www.linkedin.com/in/chaithanya-reddy-175023207/) · [Email](mailto:chaithanyareddy786@gmail.com)
+[Email](mailto:chaithanyareddy786@gmail.com)
 
 ## What I do
 
@@ -25,7 +25,6 @@ I build web apps with React, Next.js, TypeScript and Node.js, and add generative
 | [Mini Page Builder](https://github.com/chaitu786/Mini-Page-Builder) | Drag labels, inputs and buttons onto a page, edit them and save the layout. React. |
 | [Farmer Fertilizer](https://github.com/chaitu786/Farmer-Festlizer) | Farmers post crop problems and experts suggest fixes. Built by a team of 3 in a 2-day hackathon. React, Node.js, MongoDB. |
 | [Weather Application](https://github.com/chaitu786/Weather-Application) | Daily and weekly weather reports, built in both JavaScript and React. |
-| [Portfolio site](https://github.com/chaitu786/chaitu) | The code for my portfolio. |
 
 My work projects are private, so their code isn't here.
 
